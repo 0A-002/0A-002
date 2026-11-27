@@ -11,5 +11,5 @@ ${\color{#90c1dd}3}$ ${\color{#ff92b4}4}$ ${\color{#ffcbbd}5}$ ${\color{#fff4c2}
 </p>
 
 <p align=center>
-<img src="https://files.catbox.moe/ac8rjg.gif" width=100> <img src="https://files.catbox.moe/tp6h7t.gif width=100"> <img src="https://files.catbox.moe/baitz9.gif" width=100> <img src="https://files.catbox.moe/vkzffn.gif" width=100> <img src="https://files.catbox.moe/4unue8.gif" width=100>
+<img src="https://files.catbox.moe/ac8rjg.gif" width=200> <img src="https://files.catbox.moe/tp6h7t.gif" width=200"> <img src="https://files.catbox.moe/baitz9.gif" width=200> <img src="https://files.catbox.moe/vkzffn.gif" width=200> <img src="https://files.catbox.moe/4unue8.gif" width=200>
 </p>
