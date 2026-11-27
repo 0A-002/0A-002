@@ -3,6 +3,10 @@
 </p>
 
 <p align=center>
+${\color{#90c1dd}3}$$ ${\color{#90c1dd}4}$$ ${\color{#90c1dd}5}$$ ${\color{#90c1dd}6}$$ 　 ${\color{#90c1dd}raccoon}$$ ${\color{#90c1dd}tails}$$ ${\color{#90c1dd}and}$$ ${\color{#90c1dd}knotted}$$ ${\color{#90c1dd}dicks}$$
+</p>
+
+<p align=center>
 <a href="https://rentry.co/pwpfies"><img src="https://files.catbox.moe/5ku7sc.png" width=250></a> <a href="https://github.com/pwppy"><img src="https://files.catbox.moe/38cjj1.png" width=250></a> <a href="https://pwppy.atabook.org/"><img src="https://files.catbox.moe/5syjf3.png" width=250></a>
 </p>
 
