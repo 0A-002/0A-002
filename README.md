@@ -3,3 +3,5 @@
 
 WHERES MY IMAGE WHERES MY IAMGE WHERES MY IMAGE
 
+<details><summary> <img src="https://files.catbox.moe/pyqv62.gif" width="20"> 　 $${\color{#fff4c2}𝗰𝗹𝗶𝗰𝗸}$$ 　  $${\color{#ffcbbc}𝗺𝗲}$$ $${\color{#ff92b3}!}$$　  $${\color{#ff92b3}(ꈍ◡ꈍ)}$$ $${\color{#90c1dd}†๋ ̥̈ ͜𓏼˚̣̣̣}$$ </summary>
+</details>
